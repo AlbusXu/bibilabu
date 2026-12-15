@@ -1,10 +1,10 @@
-# dinoai-demos
+# dinoaidemo
 
 DinoAI 产品 H5 demo。飞书文档仍然是需求原文；这个仓库只放可点击的 demo，并发布给同事查看。
 
 GitHub Pages 从 `main` 分支的 `docs/` 目录发布。推送到 `main` 后大约 1–2 分钟生效，CDN 最多再缓存 10 分钟。
 
-线上地址：<https://albusxu.github.io/dinoai-demos/>
+线上地址：<https://albusxu.github.io/dinoaidemo/>
 
 ## 放一个新 demo
 
